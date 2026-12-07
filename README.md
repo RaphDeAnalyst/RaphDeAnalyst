@@ -1,19 +1,42 @@
-# Hi there, I'm Raphael! 👋
+# Hi, I'm Matthew Raphael Nnamani
 
-I'm a **smart contract developer** passionate about building **decentralized applications (dApps)** and **secure, efficient smart contracts**. I specialize in writing smart contracts using **Solidity** and testing/deploying them with **Foundry**. I love working on blockchain projects that push the boundaries of decentralization and innovation.
+**Chemistry Graduate | Aspiring Computational Chemist | Scientific Data Analyst**
 
-## 🔧 Technologies & Tools
-- **Blockchain**: Solidity, Ethereum, ERC-20, ERC-721, ERC-1155
-- **Development Tools**: Foundry, Hardhat, Remix
-- **Testing**: Forge (Foundry)
-- **Version Control**: Git, GitHub
+I hold a B.Sc. in Chemistry from the University of Uyo, Nigeria. My academic and research experience began in analytical chemistry, where I worked on elemental analysis, laboratory data processing and exposure-risk assessment.
 
-## 🚀 Projects
-Here are some of the projects I've worked on:
-- [ERC-1155 Whitelist Minter](https://github.com/your-username/ERC1155-Whitelist-Minter): A smart contract for minting NFTs with whitelist functionality.
+I'm currently expanding my interests into **computational chemistry and cheminformatics**, exploring how programming, molecular representations and computational methods can be used to investigate chemical systems.
 
-## 📫 Get in Touch
-- **Email**: your.email@example.com
-- **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/matthew-nnamani)
-- **Twitter**: [Your Twitter Handle](https://twitter.com/matthew_nnamani)
+### Areas of Interest
 
+- Computational Chemistry
+- Cheminformatics and Molecular Modelling
+- Scientific Computing
+- Computational Toxicology
+- Machine Learning Applications in Chemistry
+
+### Technical Skills
+
+- **Programming:** Python, SQL
+- **Scientific Computing:** RDKit, pandas, NumPy
+- **Data Analysis:** Data cleaning, exploratory data analysis, statistical analysis and visualisation
+- **Other Tools:** Git, GitHub, Excel, Power BI
+
+### Current Learning and Projects
+
+I'm working on independent projects involving:
+
+- Molecular structure representation and analysis using Python and RDKit.
+- Investigation of molecular properties and HOMO–LUMO energy gaps.
+- Data quality assessment and chemical interpretation of molecular datasets.
+- Developing reproducible scientific computing workflows.
+
+### Background
+
+My undergraduate research involved elemental analysis of commercially available baby foods using ICP-OES, alongside dietary exposure and health-risk assessment.
+
+That experience developed my interest in quantitative chemical research and continues to inform my transition towards computational approaches.
+
+### Connect
+
+- GitHub: [RaphDeAnalyst](https://github.com/RaphDeAnalyst)
+- LinkedIn: [Matthew Nnamani](https://www.linkedin.com/in/matthew-nnamani/)
